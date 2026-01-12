@@ -1,0 +1,20 @@
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    gap: 10px;
+    justify-content: center;
+}
+
+#gallery img {
+    width: 120px;
+    height: 100px;
+}
+
+.selected {
+    border: 3px solid blue;
+}
